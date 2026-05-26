@@ -1,0 +1,25 @@
+# Quartus build artifacts
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*.bak
+*.orig
+*.qar
+*.qarlog
+
+# ModelSim / QuestaSim
+simulation/
+work/
+transcript
+*.wlf
+*.vstf
+*.mpf
+*.mti
+*.do.user
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
